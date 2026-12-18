@@ -2,6 +2,8 @@
 
 **▶ Demo en vivo:** https://visor-arquitectonico.vercel.app
 
+![Captura de la demo](docs/screenshot.png)
+
 Demo inmobiliaria: edificio 3D navegable (PB + 2 pisos + cubierta) y plano 2D sincronizado,
 generados desde un único modelo de datos.
 
