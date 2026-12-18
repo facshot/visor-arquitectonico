@@ -1,5 +1,7 @@
 # FaTech | Visor Arquitectónico — Residencias Álamo
 
+**▶ Demo en vivo:** https://visor-arquitectonico.vercel.app
+
 Demo inmobiliaria: edificio 3D navegable (PB + 2 pisos + cubierta) y plano 2D sincronizado,
 generados desde un único modelo de datos.
 
